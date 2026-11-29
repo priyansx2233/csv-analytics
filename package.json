@@ -1,0 +1,28 @@
+{
+  "name": "csv-analytics",
+  "version": "1.0.0",
+  "description": "CSV Analytics - Upload and analyze CSV files with interactive dashboards",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priyansx2233/csv-analytics.git"
+  },
+  "keywords": [
+    "csv",
+    "analytics",
+    "data-visualization",
+    "flask"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/priyansx2233/csv-analytics/issues"
+  },
+  "homepage": "https://github.com/priyansx2233/csv-analytics#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

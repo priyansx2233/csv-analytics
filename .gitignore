@@ -14,3 +14,6 @@ reports/
 .idea/
 .vscode/
 *.log
+
+# Node modules
+node_modules/
